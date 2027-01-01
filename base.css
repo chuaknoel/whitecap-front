@@ -5,3 +5,4 @@
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.comic figure{opacity:1;transform:none}}
 
 .toc{margin-top:24px;padding:10px 15px;background:#edf4f5}.toc summary{font-weight:700}.toc button{display:block;color:#135d70;padding:.35em 0;text-align:left}.toc button:hover{text-decoration:underline}.wiki h3{scroll-margin-top:24px}
+@media(max-width:760px) and (min-width:641px){.mast nav{gap:12px;font-size:.88rem}.mast .brand img{width:32px}.mast .brand{font-size:1.02rem;gap:5px}}@media(max-width:410px){.mast nav{font-size:clamp(.736rem,3.42vw,.875rem)}.mast .wikiLink{padding-inline:6px}}@media(max-width:345px){.mast nav{font-size:.72rem}}
